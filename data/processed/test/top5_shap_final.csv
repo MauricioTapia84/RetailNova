@@ -1,6 +1,6 @@
 variable,importancia_shap,nombre_legible,interpretacion
 recencia_dias,0.309755608017938,Recencia (días),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-reclamos_12m,0.20424219426023504,Reclamos (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-cantidad_compras_12m,0.15498543708944468,Cantidad de compras (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-interacciones_campanas_12m,0.14483117161885878,Interacciones campañas (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-categoria_principal,0.102905593854355,Categoria Principal,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+reclamos_12m,0.20424219426023518,Reclamos (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+cantidad_compras_12m,0.15498543708944681,Cantidad de compras (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+interacciones_campanas_12m,0.14483117161886042,Interacciones campañas (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+categoria_principal,0.10290559385435412,Categoria Principal,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad

@@ -129,7 +129,7 @@ Antes de cualquier uso comercial se requieren datos reales autorizados, definici
 - `data/processed/train/dashboard_train.csv`: dataset inicial para el dashboard, sin predicciones finales.
 - `outputs/graphs/`: gráficos de EDA, comparación, calibración, clustering, curvas, matriz de confusión, ganancia/lift y SHAP.
 
-Para actualizar el dashboard, seguir [`docs/GUIA_POWER_BI_FINAL.md`](docs/GUIA_POWER_BI_FINAL.md). La probabilidad media estimada no debe presentarse como la tasa observada de abandono.
+Para preparar la demostración en Looker Studio (Google Data Studio), seguir [`docs/markdown/GUIA_LOOKER_STUDIO.md`](docs/markdown/GUIA_LOOKER_STUDIO.md). La probabilidad media estimada no debe presentarse como la tasa observada de abandono.
 
 ### Puntuar nuevos datos
 
@@ -150,13 +150,17 @@ El CSV de entrada debe tener un `id_cliente` único y las variables previas al c
 - `notebooks/01_generacion_datos.ipynb`: generación reproducible.
 - `notebooks/02_analisis_exploratorio.ipynb`: perfilado, EDA y preparación.
 - `notebooks/03_modelado_abandono.ipynb`: experimentos, selección, calibración y evaluación.
-- `docs/CORRECCIONES_EP5.md`: registro de correcciones y límites de la entrega.
-- `docs/GUIA_POWER_BI_FINAL.md`: guía para conectar las salidas al dashboard.
+- `docs/markdown/CORRECCIONES_EP5.md`: registro de correcciones y límites de la entrega.
+- `docs/markdown/GUIA_LOOKER_STUDIO.md`: guía y límites para la demostración en Looker Studio.
+- `docs/pdf/`: caso de estudio en PDF.
+- `docs/word/`: encargos e informe en formato Word.
+- `docs/excel/`: matrices de requerimientos, riesgos y sesgos.
+- `docs/text/`: verificaciones en texto plano.
 - `requirements-lock.txt`: versiones del entorno verificado.
 
 ## Estado de entrega EP5
 
-Los documentos de factibilidad y planificación originales se conservan como línea base; no se modifican retroactivamente. El registro de correcciones indica que el tablero Jira y su historial no fueron consultados ni modificados en esta revisión. La guía de Power BI y los CSV facilitan la demostración, pero no acreditan que el PBIX final esté completado. Según ese registro, siguen pendientes confirmar/entregar el dashboard Power BI, el informe final de 5–8 páginas y la presentación, además de incorporar en Jira evidencia, responsables, fechas y esfuerzo reales. No se afirma un porcentaje de avance global ni cumplimiento de presupuesto.
+Los documentos de factibilidad y planificación originales se conservan como línea base; no se modifican retroactivamente. El dashboard del proyecto se cambió a Looker Studio (Google Data Studio) y se propone Google Sheets como puente manual para la demostración; esto no acredita que el dashboard esté publicado o completo ni que exista actualización automática. Se asume una cuenta estándar existente y un conector de Google Sheets sin costo incremental de licencia. La estimación de tres meses fue descartada; la línea base de implementación de EP1 se conserva, y los costos de operación se deben estimar por separado en un horizonte común de 12 meses. No se afirma un porcentaje de avance global ni cumplimiento de presupuesto.
 
 ## Verificación y entorno
 

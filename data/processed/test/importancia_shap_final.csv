@@ -1,13 +1,13 @@
 variable,importancia_shap,nombre_legible,interpretacion
 recencia_dias,0.309755608017938,Recencia (días),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-reclamos_12m,0.20424219426023504,Reclamos (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-cantidad_compras_12m,0.15498543708944468,Cantidad de compras (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-interacciones_campanas_12m,0.14483117161885878,Interacciones campañas (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-categoria_principal,0.102905593854355,Categoria Principal,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-canal_compra,0.09973065419989839,Canal Compra,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-proporcion_compras_promocion,0.076815035659933,Proporción compras en promoción,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-devoluciones_12m,0.03921129867150317,Devoluciones (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-tasa_devoluciones,0.03237771626363219,Tasa de devoluciones,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-antiguedad_meses,0.00815671045945461,Antigüedad (meses),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-monto_promedio_compra,0.0016841280146437862,Monto promedio por compra,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
-edad,0.0016024184995760934,Edad,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+reclamos_12m,0.20424219426023518,Reclamos (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+cantidad_compras_12m,0.15498543708944681,Cantidad de compras (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+interacciones_campanas_12m,0.14483117161886042,Interacciones campañas (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+categoria_principal,0.10290559385435412,Categoria Principal,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+canal_compra,0.09973065419989711,Canal Compra,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+proporcion_compras_promocion,0.0768150356599337,Proporción compras en promoción,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+devoluciones_12m,0.03921129867151436,Devoluciones (12m),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+tasa_devoluciones,0.03237771626362481,Tasa de devoluciones,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+antiguedad_meses,0.008156710459455176,Antigüedad (meses),Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+monto_promedio_compra,0.0016841280146401723,Monto promedio por compra,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad
+edad,0.0016024184995741082,Edad,Contribución absoluta media al score base; no a probabilidad calibrada ni causalidad

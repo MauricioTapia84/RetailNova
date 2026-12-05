@@ -32,9 +32,9 @@ El notebook EDA cubre diccionario y traducción, inspección, holdout estratific
 
 ## Pendientes de gestión y entrega
 
-El informe de EP3 se conserva en docs/Encargo 2.docx como línea base. No se alteraron sus compromisos. Se debe registrar en el tablero real el trabajo efectuado, responsables, fechas, esfuerzo, estado y desviaciones; adjuntar enlaces o capturas verificables y calcular el avance contra tareas ponderadas del plan. El enlace a Jira presente en el documento no fue consultado. No se inventaron responsables, costos, aprobaciones ni porcentajes de avance.
+El informe de EP3 se conserva en `docs/word/Encargo 2.docx` como línea base. No se alteraron sus compromisos. Se debe registrar en el tablero real el trabajo efectuado, responsables, fechas, esfuerzo, estado y desviaciones; adjuntar enlaces o capturas verificables y calcular el avance contra tareas ponderadas del plan. El enlace a Jira presente en el documento no fue consultado. No se inventaron responsables, costos, aprobaciones ni porcentajes de avance.
 
-Se mantiene pendiente elaborar el dashboard comprometido en Power BI, el informe de ejecución de 5–8 páginas y la presentación. El CSV de riesgo cubre solo clientes de test para demostración; no constituye despliegue comercial sobre todos los clientes.
+Se mantiene pendiente elaborar el dashboard comprometido, el informe de ejecución de 5–8 páginas y la presentación. El CSV de riesgo cubre solo clientes de test para demostración; no constituye despliegue comercial sobre todos los clientes.
 
 
 ## Actualización del 1 de noviembre de 2026
@@ -47,4 +47,12 @@ Se añade predict.py para inferencia sin etiquetas y top5_shap_final.csv para cu
 
 Evidencia de ejecución: notebook 03 reejecutado, controles del verificador y versiones de entorno fijadas. Los notebooks 01 y 02 y el historial sintético de 36 meses se conservan de la entrega del equipo y se verifican por sus contratos; no se declara una reejecución completa de generación en esta actualización.
 
-Las métricas numéricas vigentes son exclusivamente las de outputs/model/metricas_modelado_avanzado_test.json. Las cifras de apartados anteriores documentan el historial de iteraciones y no deben copiarse al informe final. Falta incorporar el PBIX actualizado y evidencias actuales de Jira. No se publicaron commits ni se modificó Jira desde esta sesión.
+Las métricas numéricas vigentes son exclusivamente las de outputs/model/metricas_modelado_avanzado_test.json. Las cifras de apartados anteriores documentan el historial de iteraciones y no deben copiarse al informe final. Falta incorporar la evidencia del dashboard y evidencias actuales de Jira. No se publicaron commits ni se modificó Jira desde esa sesión.
+
+## Actualización del 5 de diciembre de 2026
+
+La plataforma de visualización del proyecto se cambió de Power BI a Looker Studio (Google Data Studio). Se propone Google Sheets como puente manual para conectar los CSV, usando una cuenta estándar existente y el conector estándar sin costo incremental de licencia; el dashboard no se declara publicado ni validado hasta adjuntar evidencia. Los CSV disponibles son sintéticos y de demostración, no datos operacionales.
+
+Se descartó la estimación posterior de costos de tres meses. La estimación original de EP1 se conserva como línea base de implementación para 16 semanas; los costos de operación se presentarán separadamente con un horizonte común de 12 meses para ambas alternativas. Aún se deben confirmar las horas y tarifas de mantenimiento, y cualquier infraestructura o servicio adicional; no se extrapola el costo de implementación como si fuera costo operativo.
+
+El escenario de 2.220 clientes retenidos y CLP 1.332.000.000 corresponde únicamente a ventas brutas hipotéticas. No es utilidad, beneficio incremental comprobado ni ROI. Para estimar beneficio neto se requieren margen de contribución, costos de contacto e incentivos, retención atribuible y evidencia de un piloto controlado.

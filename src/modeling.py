@@ -763,7 +763,6 @@ def evaluate_final_test(train, test, selection, prepared):
     _save_test_plots(y_test, probabilities, matrix, base_pipeline, X_test)
     # La figura SHAP explica el score del estimador base, no la probabilidad calibrada.
     import shutil
-    shutil.copyfile(GRAPHS_DIR / "matriz_confusion_modelo_test.png", GRAPHS_DIR / "matriz_confusion.png")
     fig, ax = plt.subplots(figsize=(7, 4))
     regional_frame = pd.DataFrame(regional)
     regional_frame.set_index("region")[["tasa_abandono", "probabilidad_promedio"]].mul(100).plot.bar(ax=ax)

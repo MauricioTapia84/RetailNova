@@ -11,8 +11,8 @@ python src/verify_project.py
 
 Las versiones fijadas corresponden al entorno probado con Python 3.12. Si el Python local no admite esas versiones, usar un entorno Python 3.12; requirements.txt mantiene rangos para desarrollo. No regenerar datos solo para aplicar las correcciones: los artefactos actualizados ya se incluyen.
 
-4. Si los controles muestran PASS, abrir el PBIX existente y seguir docs/GUIA_POWER_BI_FINAL.md. El CSV definitivo es data/processed/test/clientes_riesgo_test.csv.
-5. Incorporar al informe docs/Informe_EP5_RetailNova.docx la evidencia actual de Jira, integrantes, fechas y PBIX. El informe no se presenta como entrega final cerrada sin esos datos.
+4. Si los controles muestran PASS, preparar la demostración en Looker Studio (Google Data Studio) usando la guía docs/markdown/GUIA_LOOKER_STUDIO.md. La conexión propuesta usa Google Sheets como copia manual del CSV data/processed/test/clientes_riesgo_test.csv; contiene datos sintéticos y no es una fuente operativa.
+5. Incorporar al informe docs/word/Informe_RetailNova_EFT.docx la evidencia actual de Jira, integrantes, fechas y enlace/capturas del dashboard Looker Studio. No declarar el dashboard como completo sin verificar su publicación y funcionamiento.
 6. Subir los cambios desde la terminal:
 
 ```powershell

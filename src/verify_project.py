@@ -116,8 +116,8 @@ assert 'observed_churn_6m' in dashboard.columns
 assert {path.name for path in OUTPUTS_DIR.iterdir()}=={'graphs','model'}
 assert not any(path.is_file() and path.suffix.lower()=='.csv' for path in OUTPUTS_DIR.rglob('*'))
 assert all(DATA_DIR in path.parents for path in DATA_DIR.parent.rglob('*.csv'))
-assert (GRAPHS_DIR/'distribucion_objetivo.png').is_file()
-assert (GRAPHS_DIR/'matriz_confusion.png').is_file()
+assert (GRAPHS_DIR/'01_distribucion_objetivo_abandono.png').is_file()
+assert (GRAPHS_DIR/'matriz_confusion_modelo_test.png').is_file()
 assert MODEL_PATH.is_file() and MODEL_DIR.is_dir() and RAW_DIR.is_dir()
 assert ADVANCED_MODEL_PATH.is_file() and CLUSTER_MODEL_PATH.is_file()
 assert ADVANCED_TEST_METRICS_PATH.is_file()
@@ -133,7 +133,8 @@ assert set(supervised.modelo)=={
 assert len(pd.read_csv(FINAL_MODEL_SCORED_TEST_PATH))==37000
 assert (GRAPHS_DIR/'clustering_codo_pca.png').is_file()
 assert (GRAPHS_DIR/'optuna_comparacion.png').is_file()
-assert (GRAPHS_DIR/'evaluacion_curvas_test.png').is_file()
+assert (GRAPHS_DIR/'roc_test.png').is_file()
+assert (GRAPHS_DIR/'precision_recall_test.png').is_file()
 assert (GRAPHS_DIR/'ganancia_lift_test.png').is_file()
 assert (GRAPHS_DIR/'explicabilidad_shap_test.png').is_file()
 for path in sorted(NOTEBOOKS_DIR.glob('*.ipynb')):
